@@ -154,7 +154,7 @@ struct ApkgImporter {
         summary.notes = notes.count
 
         progress(0.55, "Importing cards…")
-        let newOffset = Int64(try db.scalarInt("SELECT coalesce(max(due), 0) FROM cards WHERE type=0"))
+        let newOffset = try Int64(db.scalarInt("SELECT coalesce(max(due), 0) FROM cards WHERE type=0"))
         let cards = try src.query("""
             SELECT id, nid, did, ord, type, queue, due, ivl, factor, reps, lapses, left, odue, odid, mod FROM cards
             """) { r in

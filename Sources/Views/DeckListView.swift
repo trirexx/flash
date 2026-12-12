@@ -67,6 +67,8 @@ struct DeckListView: View {
     @State private var deleting: Deck?
     @State private var path: [Deck] = []
     @State private var totalCards = 0
+    @State private var quizDeck: Deck?
+    @State private var showStats = false
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -84,6 +86,10 @@ struct DeckListView: View {
                 StudyView(deck: deck)
             }
             .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button { showStats = true } label: { Image(systemName: "chart.bar") }
+                        .accessibilityLabel("Statistics")
+                }
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Menu {
                         Button { showAddNote = true } label: { Label("Add Note", systemImage: "plus.square") }
@@ -95,6 +101,17 @@ struct DeckListView: View {
                 }
             }
             .refreshable { reload() }
+            .sheet(item: $quizDeck) { d in
+                NavigationStack {
+                    QuizSetupView(initialDeckId: d.id)
+                        .toolbar {
+                            ToolbarItem(placement: .cancellationAction) { Button("Close") { quizDeck = nil } }
+                        }
+                }
+            }
+            .sheet(isPresented: $showStats) {
+                StatsView()
+            }
             .sheet(isPresented: $showAddNote, onDismiss: reload) {
                 NavigationStack { NoteEditorView(mode: .add(deckId: nil)) }
             }
@@ -189,6 +206,10 @@ struct DeckListView: View {
         .padding(.leading, CGFloat(deck.depth) * 18)
         .contentShape(Rectangle())
         .onTapGesture { path.append(deck) }
+        .swipeActions(edge: .leading) {
+            Button { quizDeck = deck } label: { Label("Test", systemImage: "checklist") }
+                .tint(.purple)
+        }
         .swipeActions(edge: .trailing) {
             Button(role: .destructive) { deleting = deck } label: { Label("Delete", systemImage: "trash") }
             Button { renameText = deck.name; renaming = deck } label: { Label("Rename", systemImage: "pencil") }
@@ -196,6 +217,7 @@ struct DeckListView: View {
         }
         .contextMenu {
             Button { path.append(deck) } label: { Label("Study", systemImage: "play") }
+            Button { quizDeck = deck } label: { Label("Practice Test", systemImage: "checklist") }
             Button { renameText = deck.name; renaming = deck } label: { Label("Rename", systemImage: "pencil") }
             Button(role: .destructive) { deleting = deck } label: { Label("Delete", systemImage: "trash") }
         }

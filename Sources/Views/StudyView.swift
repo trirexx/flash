@@ -285,6 +285,12 @@ struct CongratsView: View {
                     .font(.footnote)
                     .foregroundColor(.secondary)
             }
+            NavigationLink {
+                QuizSetupView(initialDeckId: deck.id)
+            } label: {
+                Label("Take a Practice Test", systemImage: "checklist")
+            }
+            .buttonStyle(.borderedProminent)
             if canUndo {
                 Button("Undo last answer", action: undo)
                     .buttonStyle(.bordered)

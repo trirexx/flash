@@ -32,10 +32,10 @@ struct ContentView: View {
                 .tabItem { Label("Decks", systemImage: "rectangle.stack") }
             BrowseView()
                 .tabItem { Label("Browse", systemImage: "magnifyingglass") }
+            QuizTab()
+                .tabItem { Label("Test", systemImage: "checklist") }
             GuideView()
                 .tabItem { Label("Guide", systemImage: "book") }
-            StatsView()
-                .tabItem { Label("Stats", systemImage: "chart.bar") }
             SettingsView()
                 .tabItem { Label("Settings", systemImage: "gearshape") }
         }
