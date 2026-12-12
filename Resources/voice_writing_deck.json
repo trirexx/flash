@@ -1,0 +1,2400 @@
+{
+"name": "Voice Writing Block 1",
+"version": 1,
+"notes": [
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Answer</b>",
+"The defendant's pleading responding to the plaintiff's petition or complaint"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Bill of sale</b>",
+"An instrument evidencing a transfer of personal property"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Caption</b>",
+"The heading on a pleading: name of court, county, parties, title of the document. It goes on every pleading and transcript in the case"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Common law</b>",
+"Law evolving from ancient custom and judicial decision, as contrasted with a planned set of statutes"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Counterclaim</b>",
+"A claim a defendant makes against the plaintiff in the plaintiff's action"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Default</b>",
+"Failure to take a required step within a set time; can result in a default judgment. e.g., missing mortgage payments"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Deposition</b>",
+"Testimony taken outside the courtroom before a court reporter, other side present to cross-examine; under oath and reduced to writing. The witness is the deponent"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Eminent domain</b>",
+"Power to take private property for public use through condemnation and compensation. e.g., a city building a road"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Hypothetical question</b>",
+"Asks an expert witness to assume proven facts and give an opinion on them"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Liable</b>",
+"Responsible; chargeable with"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Plaintiff</b>",
+"The person, company or legal entity named in the caption as bringing the action"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Pleading</b>",
+"An instrument used to frame the issues in a lawsuit. Complaint, answer, counterclaim, reply"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Preponderance</b>",
+"Greater weight, said of evidence. The scales tip, even slightly"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Reply</b>",
+"The pleading that responds to an answer"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Stipulation</b>",
+"Agreement of counsel that certain facts exist, so they needn't be proven"
+],
+"tags": "legal_terms part1"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Defendant</b>",
+"One against whom the action is brought"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Costs</b>",
+"Expenses of a trial chargeable to one or both parties; usually not attorney's fees. Say the \"-sts\" crisply"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Annotations</b>",
+"Unofficial case summaries following and construing statutes in commercial statute books"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Direct evidence</b>",
+"Eyewitness evidence, as contrasted with circumstantial evidence from which conclusions are drawn"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Hung jury</b>",
+"A jury that cannot agree on a verdict"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Hostile witness</b>",
+"So hostile on direct (\"examination in chief\") that the calling party may cross-examine them. e.g., testifying against a friend"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Dismissal with prejudice</b>",
+"Dismissal without trial that bars refiling the same claim against the same party"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Dismissal without prejudice</b>",
+"Dismissal without trial that permits refiling, unless otherwise barred"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Injunction</b>",
+"A court order prohibiting some action"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Lis pendens</b>",
+"A pending lawsuit. pendens = pending"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Punitive damages</b>",
+"Money beyond actual loss, to redress mental anguish or punish wrongful conduct. MGA was awarded $85M against Mattel"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Summary judgment</b>",
+"Decision by the court without the delay or formality of a full trial. Decided on the briefs, usually at a defendant's request"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Weight of evidence</b>",
+"Relative value of all evidence on one side against the other side's"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Work product</b>",
+"An attorney's work in representing a client; ordinarily not subject to discovery"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Usury</b>",
+"Charging more than the legal rate of interest"
+],
+"tags": "legal_terms part2"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Contempt of court</b>",
+"Acts that impede the court: failing to obey an order, or disrespectful conduct"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>De jure</b>",
+"Legitimate; lawful. A de jure corporation meets every legal requirement"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Canon</b>",
+"A system of correlated rules or standards. Canon law = church law"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Allocution</b>",
+"Court's formal inquiry whether the convicted person has legal cause why judgment should not be pronounced. The defendant's statement before sentencing"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Dictum</b>",
+"A statement of law in a decision that isn't essential to it but explains the reasoning. Not binding, but citable as persuasive"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Ex parte</b>",
+"By or for one party, not adversary. Meeting the judge without the other side is improper"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Easement</b>",
+"A right of access onto, over, under or across real property. e.g., utility easements"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Joint tenancy</b>",
+"Co-ownership where a deceased tenant's interest passes to the other tenants"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Interlocutory</b>",
+"Temporary or immediate; not final. e.g., temporary custody during a divorce"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Guardian ad litem</b>",
+"Appointed to protect a minor's (or incapacitated person's) interests during specific litigation"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Et seq.</b>",
+"And following"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Mandamus</b>",
+"A higher court's order directing a lower court to take certain action"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Res gestae</b>",
+"Things done: acts and declarations forming the environment of the issue, admissible as a hearsay exception. \"That person is robbing the bank!\""
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Retainer</b>",
+"The arrangement (or fee) by which a lawyer represents a client, usually ongoing"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Supra</b>",
+"Above; earlier in this document. A short case citation in a brief"
+],
+"tags": "legal_terms part3"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Tenants in common</b>",
+"Co-ownership where a deceased tenant's interest passes to their heirs, not to the other tenants"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Suo nomine</b>",
+"In one's own name"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Riparian rights</b>",
+"Rights of the owner of land on the banks of a waterway"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Venue</b>",
+"The place of jurisdiction"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Wanton</b>",
+"Grossly negligent or careless. \"Willful and wanton\""
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Nisi prius</b>",
+"The trial court where a case is tried to a jury, as distinguished from the appellate court"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Impeachment</b>",
+"Destroying a witness's credibility. e.g., with prior inconsistent deposition testimony"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Inculpatory</b>",
+"Tending to incriminate or bring about a conviction"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Lex loci</b>",
+"The law of the place. Often chosen in contracts"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Domicile</b>",
+"Your actual home; stronger than a residence. Several residences, only one domicile"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Consideration</b>",
+"In contracts, value given or received (money, services, property, mutual performance); what makes a contract binding"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Best evidence</b>",
+"Evidence from the most reliable source: the original rather than a copy"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Certiorari</b>",
+"Appellate review of a lower court's action; a writ of review. The Supreme Court agrees to hear a case"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Demurrer</b>",
+"\"I admit for argument's sake that your facts are true, but they give you no valid claim against me\""
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Bail</b>",
+"Security guaranteeing an accused person will appear at a hearing or trial"
+],
+"tags": "legal_terms part4"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Caveat</b>",
+"Warning. Caveat emptor = buyer beware"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>De novo</b>",
+"Anew; starting over as though not done before"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Damages</b>",
+"The monetary redress one seeks to recover from another"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Directed verdict</b>",
+"A verdict the judge instructs the jury to return when there are no factual issues to decide. Criminal: judgment of acquittal"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>In camera</b>",
+"In chambers"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Judge pro tem</b>",
+"A lawyer appointed to sit on the bench when the regular judge can't be there"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Mala fides</b>",
+"With bad faith (opposite of bona fide)"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Extradition</b>",
+"Surrender of an alleged criminal by one state to another"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Dissent</b>",
+"A judge's opinion disagreeing with the court's majority"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Equity</b>",
+"An owner's interest in property beyond what is owed on the mortgage or purchase price"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Res judicata</b>",
+"A point once in controversy, now judicially settled"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Statute</b>",
+"Written law enacted by the legislature"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Prima facie</b>",
+"On first appearance. A prima facie case stands until contradicted and overcome by other evidence"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Ordinance</b>",
+"A municipal statute. Noise, snow removal, pets, zoning"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Legal Terms",
+"type": "reversed",
+"fields": [
+"<b>Security agreement</b>",
+"A lien on goods or personal property securing installment payments; replaces the old chattel mortgage"
+],
+"tags": "legal_terms part5"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>ackdams</b>",
+"actual damages"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>assenby</b>",
+"assault and battery"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>at-burg</b>",
+"attempted burglary"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>browt</b>",
+"beyond a reasonable doubt"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>preponev / prepon</b>",
+"preponderance of the evidence / of evidence"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>memjur</b>",
+"members of the jury"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>lagey</b>",
+"ladies and gentlemen"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>laiz-co</b>",
+"ladies and gentlemen of the jury"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>circum-ev</b>",
+"circumstantial evidence"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>cred-co or cred-ev</b>",
+"credible evidence"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>co-neg</b>",
+"contributory negligence"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>do-do / do-dos</b>",
+"defendant / defendants"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>po-po / po-pose</b>",
+"plaintiff / plaintiffs"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>crebel</b>",
+"credibility"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>exdam</b>",
+"exemplary damages"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>pune-dam or pun-dam</b>",
+"punitive damages"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>comdam</b>",
+"compensatory damages"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>attie</b>",
+"attorney"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>MSJ</b>",
+"motion for summary judgment"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>prej</b>",
+"prejudice"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>MVA</b>",
+"motor vehicle accident"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>reas-doubt / reas-care</b>",
+"reasonable doubt / reasonable care"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>sum-judge or sum-jo</b>",
+"summary judgment"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>wit-co</b>",
+"witnesses"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>RDMC / RDMP</b>",
+"within a reasonable degree of medical certainty / probability"
+],
+"tags": "brief_forms"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Keek / Kak</b>",
+"Q marker / A marker"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Keeko / Kako</b>",
+"Q Okay. / A Okay."
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Yes-co / No-co</b>",
+"A Yes. (new line) Q / A No. (new line) Q"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Seezer / Sozer</b>",
+"A Yes, sir. Q / A No, sir. Q"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Meezer / Mozer</b>",
+"A Yes, ma'am. Q / A No, ma'am. Q"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>ITC / ITR</b>",
+"Is that correct? / Is that right?"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>INTC / INTR</b>",
+"Isn't that correct? / Isn't that right?"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>Yay-yay / Nay-nay</b>",
+"uh-huh / huh-uh (must be briefed; Dragon can't output them)"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>date-co</b>",
+"date of the accident"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>IDR / do-rem / do-call</b>",
+"I don't remember / Do you remember / Do you recall (\"doo-cull\")"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>MVA</b>",
+"motor vehicle accident"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>RDMC / RDMP</b>",
+"within a reasonable degree of medical certainty / probability"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>browt / preponev</b>",
+"beyond a reasonable doubt / preponderance of the evidence"
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Q&A Brief Forms",
+"type": "reversed",
+"fields": [
+"<b>SPEE-1 / SPEE-2</b>",
+"extra speakers in the 25-minute Q&amp;A (attorney / judge); return with \"SPEE-1 Keek\""
+],
+"tags": "brief_forms qa"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>End, fragment follows</b>: how is it punctuated?",
+"commas<br><i>It was a large car, that is, a sedan.</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>End, full sentence follows</b>: how is it punctuated?",
+"semicolon before, comma after<br><i>It was a large car; that is, it was a sedan.</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>End, list follows</b>: how is it punctuated?",
+"colon before, comma after<br><i>We toured four cities: that is, Reno, Las Vegas, Phoenix, and Tucson.</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>Renames something far back</b>: how is it punctuated?",
+"dash before, comma after<br><i>…trouble concentrating -- that is, a migraine.</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>Mid-sentence</b>: how is it punctuated?",
+"dash, comma, dash<br><i>I saw him early -- that is, around 7:30 -- and not again.</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"that is / namely\" appositive — <b>After a question</b>: how is it punctuated?",
+"? then comma, end by tone<br><i>What time? That is, what time of year?</i>"
+],
+"tags": "punctuation mww appositive"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Direct address to the jury</b>?",
+"\"Members of the jury, there should be no prejudice…\" / \"Ladies and gentlemen, a reasonable doubt is just what it implies.\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Court = judge, capitalized</b>?",
+"\"…the Court never expresses its own opinion…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>State capitalized as the prosecuting party or entity</b>?",
+"\"unless the State should convince you…\"; \"the State of South Carolina\" (entity) vs \"citizens of the state\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Appositive commas around a party name</b>?",
+"\"the defendant, Railway Company, was negligent\"; \"the driver of the car, Harold Hopkins, was familiar…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Interrupting phrase set off</b>?",
+"\"If, on this question, you find…\"; \"You jurors have seen this crossing and, therefore, you will better understand…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Question embedded in a statement, no ?</b>?",
+"\"…the question is, has there been testimony… beyond a reasonable doubt.\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Series with Oxford comma</b>?",
+"\"whimsical, capricious, or fanciful doubt\"; \"look, act, and sound like real people\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Semicolon between clauses that already contain commas</b>?",
+"\"…each has its unique features; and the difference between the schools…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Possessives</b>?",
+"\"the author's skill\", \"the characters' lives\" (plural), \"the defendant's plea\", \"The Citadel's Corps of Cadets\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Hyphens</b>?",
+"well-drawn, re-create, right-of-way, single-gender, four-year degree programs, 19-year-old female"
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Numbers</b>?",
+"80 yards, 12 public colleges, the past 50 years, a 1993 honor grad; ten public technical schools (one through ten spelled out)"
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Proper names from word lists</b>?",
+"The Citadel, Corps of Cadets, General Assembly, Winthrop U; board of trustees stays lowercase"
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Direct address at the end of a sentence</b>?",
+"\"That distinction will have to be made by you, ladies and gentlemen.\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>False start / restart</b>?",
+"\"Because if you didn't vote -- if you don't have a unanimous verdict…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Sentence inside a sentence</b>?",
+"\"…guilty of murder in the first degree -- and that must be a finding beyond a reasonable doubt -- then the jury…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Quoted thoughts, with Well/Oh set off</b>?",
+"you may say, \"Well, fine. This is murder in the second degree.\" / \"Oh, boy. I think everybody ought to.\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Degree hyphenation</b>?",
+"first-degree murder, second-degree murder (before the noun) vs murder in the first degree"
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Numbered list items inside a sentence</b>?",
+"\"…that is, one, that the jury has found… murder in the first degree; and, two, that one or more…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Interrupters set off</b>?",
+"\"The Court is, therefore, required…\"; \"So we want to be sure, as I said, that…\"; \"You may, in other words, automatically vote…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Tag at the end</b>?",
+"\"That's what they are entitled to, all right?\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Fragment kept as its own sentence</b>?",
+"\"Or the opposite of that.\" / \"In other words, whether robbery, burglary, or both are present…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>Singular possessive</b>?",
+"\"a witness's interest\", \"a witness's testimony\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Transcript Format",
+"type": "basic",
+"fields": [
+"How do the masters handle: <b>and/or</b>?",
+"\"…such a finding, and/or would preclude…\""
+],
+"tags": "masters"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"What volume do you dictate at?",
+"Just above a whisper, with tone (level 1 on the 10-to-1 volume ladder). Whispering adds air Dragon misreads."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How many words do you take in before speaking?",
+"3–5 words (2 if long), then say them quickly as a group."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"You fall behind. Where do you pick up?",
+"At the very next word you hear — not the next sentence."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How long a drop disqualifies you?",
+"10+ words."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Speakers or headphones for playing tracks?",
+"Speakers, never headphones (headphones make you too loud). Headphones are only for transcribing."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How should you breathe?",
+"Horizontally into the lower lungs (belly and back expand), not chest and shoulders. Let the abdomen deflate slowly."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Four breathing mistakes to avoid",
+"Breaking the seal, little snips of air, huge breaths, holding your breath."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How should multi-syllable words be said?",
+"Fast, as one unit. A dragged-out \"beginning\" reads as three words to Dragon. Separate words robotically."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Which words does Dragon struggle with most?",
+"The small words: the, a, an, and, in."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How much inflection?",
+"Minimal, except a slight drop at sentence ends so you can find them later."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How do you get \"in the zone\"?",
+"Stare at a dot or object and listen for sounds, not context."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"What do you say for the Q and A markers?",
+"KEEK = Q, KACK = A — crisp and staccato, always followed by words."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Why not just say \"Q\" and \"A\"?",
+"They clash with \"queue\" and \"a\"."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"What punctuation do you dictate in Block 1?",
+"None — only the KEEK/KACK markers. Punctuation dictation starts in Block 2."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How do you check whether you're too loud (the monitor test)?",
+"Record the room with the recorder unplugged from the mask, an arm's length away. On playback you should hear only the track, never your voice."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"When should you re-run the monitor test?",
+"Each time you move up a speed — people get louder as they go faster."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"You say the wrong Q/A marker. What do you do?",
+"Say the right one and transcribe the second."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How often should you switch mask hands on long jobs?",
+"Every 15–20 minutes."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How should the mask be stored?",
+"Face-up so condensation dries (wet mics ruin recognition)."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Olympus recorder record level setting?",
+"Menu → Record level → LOW (not auto). At least 2 battery bars; confirm the level bars move."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Why a two-cord (dual-mic) mask?",
+"So on the job you can run a backup recording beside Dragon/CAT."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Before buying a new mask, try…",
+"A new face piece (~$35–40); they're interchangeable and personal."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Brief forms: how many to add at a time?",
+"1–3 (2, maybe 3) at a time, on a sticky note, until automatic."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"What makes a good brief form?",
+"It saves a syllable, rolls off your tongue, and is never a real English word."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How much does pausing to recall a brief form cost?",
+"3–4 words."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"Three kinds of dictation",
+"Literary (any subject, hardest), jury charge (judge instructing the jury), Q&amp;A (two voices)."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Technique",
+"type": "basic",
+"fields": [
+"How much should you practice?",
+"30 min–2 hours, 5–6 days a week, like an appointment."
+],
+"tags": "technique"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Homework transcript format",
+"Courier New 12, double-spaced, Tab (5 spaces) per paragraph, two spaces after every sentence."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Naming scheme (where and what)",
+"On the audio file, document file and first line: first initial, last name, class, type — e.g. S Flynn Class 3 Lit 120."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"How long do you get to transcribe a homework track?",
+"One hour, timed from when you sit down to type."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"How many times can you play a homework track?",
+"Once (one-shot, like a certification test)."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Express Scribe auto back step setting",
+"3000 ms."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Which file do you submit from Express Scribe?",
+"The desktop file — never Express Scribe's copy (it becomes a .DCT the portal rejects)."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Q&amp;A homework layout",
+"Each Q and A on its own line, starting Q + Tab or A + Tab (a period after Q/A is fine, no colon). Double-spaced."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"What disqualifies a transcript's spacing?",
+"Single spacing — it must be double-spaced."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Pass mark per track",
+"95% accuracy (school wants 97–99%)."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Errors allowed at 95%: 120 / 130 / 140 / 150 wpm",
+"30 / 32 / 35 / 37."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"How is accuracy computed?",
+"Total words = speed × minutes. Accuracy = (total − errors) ÷ total. e.g. 8 errors at 120 → 592 ÷ 600 = 98.6%."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"What is in the Class 9 Block 1 test?",
+"150 literary, 150 jury charge, 150 Q&amp;A, plus a 45-minute written test."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Requirement to get assigned the Class 9 test",
+"Pass all three legs of the Class 8 practice test with 37 errors or fewer each, then email staff."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Test day: how is the test audio played?",
+"One continuous recording, never paused, played once all the way through. Don't transcribe the warm-up."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Test day: how long per track?",
+"One hour per track (literary, JC, Q&amp;A). Fill blanks from your audio; never replay the test."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Certification tests: what goes on the USB flash drive?",
+"One voice file plus documents; confirm the file extension (never .DCT)."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"Quiz attempts before you must email for a reset",
+"2."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"How long does a block take?",
+"90 days per block (8 classes + a test), about one class per 10 days."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"NVRA grades against which references?",
+"Merriam-Webster's Collegiate (11th ed.) and The Gregg Reference Manual."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Homework & Tests",
+"type": "basic",
+"fields": [
+"When does NVRA stop grading a segment?",
+"Once you're 15 errors over the limit."
+],
+"tags": "homework_tests"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is a missing comma after the year in a date an error?",
+"Yes — date and City, State commas are required."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is May 1 vs May 1st an error?",
+"No."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is a missing hyphen in a compound adjective an error?",
+"No (e.g. 15 page report)."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is don't ↔ do not an error?",
+"Yes — contraction vs full form counts."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is a missing Q or A marker an error?",
+"Yes, each one."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is 11 million vs eleven million an error?",
+"No."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is leaving out \"dollars\" or \"percent\" entirely an error?",
+"Yes — it's a dropped word (but $ vs dollars is fine)."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is a missing Oxford comma an error?",
+"The Oxford comma itself is optional; other missing series commas count."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Is missing direct-address comma an error?",
+"Yes, each one."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Sound-alike proper names spelled differently?",
+"Not an error if same syllable count and used consistently."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Period instead of a semicolon between closely related sentences?",
+"Not an error."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Paraphrasing counts as…",
+"Several errors (each wrong word)."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"pick up vs pickup (compound split or joined wrong)?",
+"Error."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Errors",
+"type": "basic",
+"fields": [
+"Do dashes marking a confusing spot count against you?",
+"No — dashes don't, dropped words do."
+],
+"tags": "errors"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"affect vs effect (verbs)",
+"affect = influence (~99% of cases). effect = bring about (\"The judge effected new rules\")."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"affect vs effect (nouns)",
+"effect = result (side effects, take effect). affect = displayed mood in psychology (\"Jimmy's affect was flat\")."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"its vs it's",
+"its = possessive (the dog hid its bone). it's = it is / it has."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"your vs you're",
+"your = possessive. you're = you are."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"there / they're / their",
+"there = place (contains \"here\"); they're = they are; their = possessive before a noun."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"sometime / sometimes / some time",
+"sometime = unspecified moment; sometimes = occasionally; some time = a span."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"anytime vs any time",
+"anytime = whenever; any time = an amount of time. After \"at\", always two words."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"\"alright\" or \"all right\"?",
+"Always \"all right\" — two words."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"till or 'til?",
+"till."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"judgment or judgement?",
+"judgment (no e after the g)."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"gonna / wanna / 'cause",
+"going to / want to / because."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"Ums and uhs?",
+"Leave them out unless one is the witness's only audible answer. Write uh-huh / huh-uh exactly; never interpret."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Word Usage",
+"type": "basic",
+"fields": [
+"Shorthand: rogs, depos, trips, ADLs",
+"interrogatories, depositions, transcripts, activities of daily living."
+],
+"tags": "word_usage"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"Okay.\" and \"All right.\"",
+"Always separate sentences."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Polite command phrased as a question (\"Would you please state your name for the record\")",
+"Period — if it can't be answered yes or no, it's a command."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"Can you…\" — period or question mark?",
+"Question mark when asking about ability. Asking someone to act (\"Can you lock it when you leave.\") → period."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Yes/No + echo vs Yes/No + new information",
+"Echo → comma (\"No, I didn't go.\"). New info → two sentences (\"No. They told me to go across the hall.\")."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Comma before FANBOYS?",
+"When it joins two clauses of 5+ words. Short clauses get none."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Comma after \"so\"?",
+"Only if a throwaway follows (\"So, you know, …\"). Comma before \"so\" if \"therefore\" fits."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Dependent clause first vs after",
+"First → comma. After → none."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Throwaways (you know, I mean, like)",
+"Commas, never dashes."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Date commas",
+"\"March 17, 2025, was…\" — comma after the year too. Month and year only: no comma."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Money formats",
+"$4,277 and 38 cents (cents only if said), $1,000, $3 million, $1.2 billion."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"How do you type a dash?",
+"Space, two hyphens, space ( -- )."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Capital after a dash?",
+"No — unless a proper noun or I."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Stutters",
+"Report only whole words (\"I -- I just -- I was trying\"); partial words are left out."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Colon before a question",
+"\"Let me ask you this: What time…?\" — capitalize if a complete sentence follows."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Tag question after a statement",
+"Semicolon: \"You were born in Little Rock, Arkansas; correct?\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Series of short questions (elliptical)",
+"\"Was the car black? gray? silver?\" — one space, lowercase."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Series with \"or\" before the last item",
+"Commas and one ?: \"Was it red, blue, or green?\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Semicolons in a series",
+"When items contain commas: \"Pasadena, California; Las Vegas, Nevada; and Tampa, Florida\"."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Run-ons",
+"Join at most three sentences (comma, then semicolon), then start a new one."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Exhibit parenthetical",
+"(Exhibit Number 1 was marked for identification.) — spell out Number, not No."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"A witness nods. What do you write?",
+"(Nods head.) — never interpret a nod as yes or no."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Compound adjective hyphen test",
+"If neither word alone can describe the noun, hyphenate (two-year college, six-year-old boy but six years old)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Hyphen after an -ly adverb or with percentages?",
+"No (casually explained answers; a 5% fall)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"Court\" capitalization",
+"Capitalize when it means the judge (\"The Court asks…\"). Missing it counts as an error."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"plaintiff / defendant capitalization",
+"Lowercase unless made proper (\"Defendant Marcy Rosen\", \"Plaintiff's Exhibit Number 1\")."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Number after a noun",
+"Makes it proper: Exhibit 5, Interrogatory Number 4. But page and line stay lowercase."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Numbers: spell out or digits?",
+"Spell out one through ten; digits for 11+. Spell out at sentence start unless 3+ digits."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"eight o'clock\" — how does Sarah write it?",
+"8:00 (8:30 a.m., 10:00 p.m.)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Singular possessive of witness (MWW)",
+"witness's. Plural: witnesses'."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Mr. Reynolds — possessive: MWW vs Morson's",
+"MWW: always 's (Mr. Reynolds's). Morson's: only ' if you don't hear the extra syllable (Mr. Reynolds')."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Joint vs separate ownership",
+"Joint: last name only (Isaac and Virginia's alibi). Separate: each (Isaac's and Virginia's alibis)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Possessive pronouns",
+"Never an apostrophe: hers, ours, theirs, its, yours, whose."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Time and money possessives",
+"an hour's break, two weeks' vacation — but a one-week vacation (hyphenated adjective)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Said \"quote/unquote\"",
+"She said, quote, \"She was as crazy as a fox,\" unquote."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Commas and periods with quotation marks",
+"Inside. Colons and semicolons outside."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Speaker IDs in colloquy",
+"Caps with a colon: THE COURT:, MR. SMITH:, THE VIDEOGRAPHER:."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Objection series punctuation",
+"and/or between every objection: no punctuation. None: a period after each. and only before the last: commas."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"\"Strike that\" / \"Correction\"",
+"Dash before, period after, then a new paragraph: \"…May 24th -- correction, May 25.\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Interrupted but the speaker keeps going (Q&amp;A)",
+"Q. How far away were you from -- A. Ten feet. Q. -- the door?"
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Inner question inside a sentence (dashes)",
+"? before the second dash: \"…on the 14th of -- was that a Friday? -- June, I believe.\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Interruption vs trailing off",
+"Dash for interruptions; ellipsis ( . . . ) for trailing off."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Statement word order meant as a question",
+"Question mark: \"They were traveling eastbound at the time?\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Recollection tag",
+"Stands alone: \"What was his condition? Do you know?\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Incomplete lead-in to a question",
+"No punctuation: \"My question is who was in charge?\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Indirect question",
+"Period: \"He was wondering why she was not fired.\""
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Exclamation marks in transcripts?",
+"No — they'd be an interpretation."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"When must you start a new paragraph?",
+"Change of speaker, change of person addressed. Also change of topic (and every 6–8 lines in literary/JC)."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Slant ( / ) uses",
+"Dates in figures (8/5/25), and/or, either/or, blood pressure 118/70."
+],
+"tags": "punctuation"
+},
+{
+"deck": "Voice Writing Block 1::Punctuation",
+"type": "basic",
+"fields": [
+"Year range with apostrophe",
+"\"from '94 to 2004\" → '94-2004."
+],
+"tags": "punctuation"
+}
+]
+}
